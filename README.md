@@ -13,16 +13,13 @@
 <a href="https://github.com/Syakigrodan/coffeshop"><img src="assets/app-kopisenja.svg" width="49%" alt="Kopi Senja" /></a>
 <a href="https://github.com/Syakigrodan/MatsiGerbangLogika"><img src="assets/app-gerbang.svg" width="49%" alt="Logic Gates" /></a>
 <a href="https://github.com/Syakigrodan/SARGA-WEB-MOCKUP"><img src="assets/app-sarga.svg" width="49%" alt="Sarga" /></a>
+<a href="https://github.com/Zilfs/SiagaKU"><img src="assets/app-siagaku.svg" width="49%" alt="SiagaKU" /></a>
+<a href="https://github.com/Syakigrodan/MyPortoV1"><img src="assets/app-myporto.svg" width="49%" alt="MyPortoV1" /></a>
 
-<details>
-<summary><b>📂 open more_projects/</b></summary>
-<br/>
-
-<a href="https://github.com/Syakigrodan/RumahSakit-native">RumahSakit-native</a> · <a href="https://github.com/Syakigrodan/WebPeduliDiri">WebPeduliDiri</a> · <a href="https://github.com/Syakigrodan/SaintekFood">SaintekFood</a> · <a href="https://github.com/Syakigrodan/java-kopishop">java-kopishop</a> · <a href="https://github.com/Syakigrodan/MyPortoV1">MyPortoV1</a>
-
-</details>
 
 <a name="skills"></a>
+
+<img src="assets/soft-panel.svg" width="100%" alt="soft-panel" />
 
 <img src="assets/skills-panel.svg" width="100%" alt="skills-panel" />
 
