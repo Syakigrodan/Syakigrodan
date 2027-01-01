@@ -2,10 +2,14 @@
 
 <img src="assets/boot.svg" width="100%" alt="boot" />
 
+<a href="#log"><img src="assets/btn-log.svg" width="24%" alt="log" /></a>
 <a href="#work"><img src="assets/btn-work.svg" width="24%" alt="work" /></a>
 <a href="#skills"><img src="assets/btn-skills.svg" width="24%" alt="skills" /></a>
-<a href="#log"><img src="assets/btn-log.svg" width="24%" alt="log" /></a>
 <a href="#mail"><img src="assets/btn-mail.svg" width="24%" alt="mail" /></a>
+
+<a name="log"></a>
+
+<img src="assets/about.svg" width="100%" alt="about" />
 
 <a name="work"></a>
 
@@ -22,10 +26,6 @@
 <img src="assets/soft-panel.svg" width="100%" alt="soft-panel" />
 
 <img src="assets/skills-panel.svg" width="100%" alt="skills-panel" />
-
-<a name="log"></a>
-
-<img src="assets/journey.svg" width="100%" alt="journey" />
 
 <img src="https://raw.githubusercontent.com/Syakigrodan/Syakigrodan/output/github-snake-dark.svg" width="100%" alt="snake" />
 
