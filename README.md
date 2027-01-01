@@ -2,7 +2,7 @@
 
 <img src="assets/boot.svg" width="100%" alt="boot" />
 
-<a href="#log"><img src="assets/btn-log.svg" width="24%" alt="log" /></a>
+<a href="#log"><img src="assets/btn-log.svg?v=2" width="24%" alt="about" /></a>
 <a href="#work"><img src="assets/btn-work.svg" width="24%" alt="work" /></a>
 <a href="#skills"><img src="assets/btn-skills.svg" width="24%" alt="skills" /></a>
 <a href="#mail"><img src="assets/btn-mail.svg" width="24%" alt="mail" /></a>
